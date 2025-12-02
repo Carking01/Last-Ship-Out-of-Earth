@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"Ship_Explosion",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":4.76127,
+  "name":"Ship_Explosion",
+  "parent":{
+    "name":"Better Asteroids",
+    "path":"Better Asteroids.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Ship_Explosion.wav",
+  "type":1,
+  "volume":1.0,
+}

@@ -1,0 +1,13 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_bullet","order":1,"path":"objects/obj_bullet/obj_bullet.yy",},
+    {"name":"obj_game","order":3,"path":"objects/obj_game/obj_game.yy",},
+    {"name":"obj_rock","order":2,"path":"objects/obj_rock/obj_rock.yy",},
+    {"name":"Deploy","order":4,"path":"sounds/Deploy/Deploy.yy",},
+    {"name":"Explosion","order":2,"path":"sounds/Explosion/Explosion.yy",},
+    {"name":"Ship_Explosion","order":3,"path":"sounds/Ship_Explosion/Ship_Explosion.yy",},
+    {"name":"Spaceship","order":1,"path":"sprites/Spaceship/Spaceship.yy",},
+    {"name":"Sprite6","order":5,"path":"sprites/Sprite6/Sprite6.yy",},
+  ],
+}

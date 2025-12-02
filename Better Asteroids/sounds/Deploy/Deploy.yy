@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"Deploy",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.0,
+  "name":"Deploy",
+  "parent":{
+    "name":"Better Asteroids",
+    "path":"Better Asteroids.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Deploy.ogg",
+  "type":0,
+  "volume":1.0,
+}
